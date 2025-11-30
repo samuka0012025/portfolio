@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Meu Portfólio</title>
+        <link rel="stylesheet" href="./styles/style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Samuel da Silva</h1>
+            
+            <nav>
+                <ul>
+                    <li><a href="#sobre">Sobre mim</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <button id="toggle-theme">🌙 Tema Escuro</button>
+        </header>
+
+        <main>
+            <h2>Bem-vindo ao meu Portfólio!</h2>
+            <p>Este é meu primeiro site criado em HTML, CSS e JavaScript.</p>
+        </main>
+
+        <section id="sobre" class="fade-in">
+            <h2>Sobre mim</h2>
+            <p>
+                Olá! Meu nome é Samuel e estou começando meus estudos em HTML, CSS e 
+                JavaScript. Este portfólio foi criado para mostrar minha evolução e meus
+                futuros projetos.
+            </p>
+
+            <p>
+                Tenho interesse em desenvolvimento web, sistemas e tecnologia em geral. Estou 
+                aprendendo passo a passo, com calma, entendendo cada linha de código.
+            </p>
+        </section>
+
+        <section id="projetos" class="fade-in">
+            <h2>Projetos</h2>
+
+            <div class="projeto">
+                <h3>Projeto 1 - Página simples em HTML</h3>
+                <p>
+                    Meu primeiro projeto básico usando apenas HTML. Aprendi a criar títulos, 
+                    parágrafos e links.
+                </p>
+                <a href="#" target="_blank">Ver projeto</a>
+            </div>
+
+            <div class="projeto">
+                <h3>Projeto 2 - Estrutura de Portifólio</h3>
+                <p>
+                    Projeto atual: construção de um portfólio com HTML, CSS e JavaScript. 
+                </p>
+                <a href="#" target="_blank">Ver projeto</a>
+            </div>
+        </section>
+
+        <section id="contato" class="fade-in">
+            <h2>Contato</h2>
+
+            <form>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome...">
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="Seu e-mail...">
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea 
+                    id="mensagem"
+                    name="mensagem"
+                    rows="5"
+                    placeholder="Escreva sua mensagem..."
+                ></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+        <footer class="fade-in">
+            <p>&copy; 2025 Samuel da Silva. Todos os direitos reservados.</p>
+
+            <p>
+                <a href="https://github.com/samuka0012025" target="_blank">GitHub</a> |
+                <a href="https://www.linkedin.com/in/samuel-da-silva-4687ba196?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app " target="_blank">LinkedIn</a>
+            </p>
+        </footer>
+        
+        <script src="./scripts/script.js"></script>
+    </body>
+</html>
